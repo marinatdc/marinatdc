@@ -2,7 +2,6 @@
 
 <p align="left">
   <img src="https://img.shields.io/badge/Status-Estudante%20de%20Engenharia%20de%20Software-04D361?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Foco-Full%20Stack%20%2526%20Mobile-blue?style=for-the-badge&logoColor=white" />
 </p>
 
 ### 🎓 Sobre Mim
@@ -12,7 +11,6 @@
 * 💻 Cursando Engenharia de Software.
 * 📱 Desenvolvimento com foco em aplicações Web de alta performance e Mobile (React & React Native).
 * 🛠️ Experiência prática na construção de APIs escaláveis utilizando arquiteturas modernas.
-* 📚 Atualmente desenvolvendo projetos práticos com **Expo**, integrando as melhores práticas do mercado.
 
 ---
 
@@ -46,13 +44,3 @@ Para deixar o seu perfil mais visual e tecnológico, aqui estão as suas stacks 
   <img width="45px" title="Linux" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" />
 </div>
 
----
-
-### 📊 Estatísticas do GitHub
-
-<p align="left">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO_AQUI&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO_AQUI&layout=compact&theme=tokyonight"/>
-</p>
-
-📬 **Vamos nos conectar?** No seu perfil real, você pode adicionar abaixo links para o seu LinkedIn e e-mail!
