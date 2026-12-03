@@ -44,10 +44,7 @@ jobs:
       - name: Atualizar cache dos cartões
         run: |
           cache_date="$(date -u +%Y%m%d)"
-          sed -i -E \\
-            -e "s#profile/stats[.]svg([?]v=[0-9]+)?#profile/stats.svg?v=${cache_date}#" \\
-            -e "s#profile/top-langs[.]svg([?]v=[0-9]+)?#profile/top-langs.svg?v=${cache_date}#" \\
-            README.md
+          sed -i -E -e "s#profile/stats[.]svg([?]v=[0-9]+)?#profile/stats.svg?v=${cache_date}#" -e "s#profile/top-langs[.]svg([?]v=[0-9]+)?#profile/top-langs.svg?v=${cache_date}#" README.md
 
       - name: Salvar cartões gerados
         run: |
