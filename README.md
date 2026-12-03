@@ -35,8 +35,8 @@ Sou estudante de **Engenharia de Software** e gosto de transformar ideias em sol
 ## 📊 GitHub em números
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=marinatdc&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&locale=pt-br" alt="Estatísticas do GitHub de Marina" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marinatdc&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Linguagens mais usadas nos repositórios de Marina" />
+  <img height="165" src="./profile/stats.svg" alt="Estatísticas do GitHub de Marina" />
+  <img height="165" src="./profile/top-langs.svg" alt="Linguagens mais usadas nos repositórios de Marina" />
 </div>
 
 <div align="center">
