@@ -1,6 +1,6 @@
 <div align="center">
 
-# Olá, eu sou Marina Terrada 👋
+# Olá, eu sou Marina Terra 👋
 
 **Estudante de Engenharia de Software · Desenvolvimento Web & Mobile**
 
