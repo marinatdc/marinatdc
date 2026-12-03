@@ -29,7 +29,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=marinatdc&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&locale=pt-br
+          options: username=marinatdc&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&locale=pt-br&hide=stars,contribs
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
