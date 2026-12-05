@@ -35,8 +35,8 @@ Sou estudante de **Engenharia de Software** e gosto de transformar ideias em sol
 ## 📊 GitHub em números
 
 <div align="center">
-  <img height="165" src="./profile/stats.svg?v=20261204" alt="Estatísticas do GitHub de Marina" />
-  <img height="165" src="./profile/top-langs.svg?v=20261204" alt="Linguagens mais usadas nos repositórios de Marina" />
+  <img height="165" src="./profile/stats.svg?v=20261205" alt="Estatísticas do GitHub de Marina" />
+  <img height="165" src="./profile/top-langs.svg?v=20261205" alt="Linguagens mais usadas nos repositórios de Marina" />
 </div>
 
 <div align="center">
